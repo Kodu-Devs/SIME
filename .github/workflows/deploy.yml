@@ -41,6 +41,7 @@ jobs:
             docker exec -i sime-app php artisan migrate --force
             docker exec -i sime-app php artisan optimize:clear
             docker exec -i sime-app php artisan optimize
+            docker compose restart app
 
       - name: Notificar éxito a Discord
         if: success()
